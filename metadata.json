@@ -1,0 +1,6 @@
+{
+  "name": "RAPIIN MATE — Laundry Kiloan & Satuan",
+  "description": "Website profil usaha, katalog layanan kiloan dan satuan, kalkulator estimasi biaya laundry, serta pemesanan langsung via WhatsApp untuk RAPIIN MATE Pondok Aren, Bintaro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
