@@ -12,6 +12,7 @@ import {
   SubmittedOrderState,
 } from './components/OrderSummaryPanel';
 import { SatuanSection } from './components/SatuanSection';
+import { TestimonialsSection } from './components/TestimonialsSection';
 import { BUSINESS_INFO } from './config/laundryConfig';
 import {
   buildWhatsAppMessage,
@@ -236,6 +237,8 @@ export default function App() {
 
       <main className="flex-1">
         <HeroSection />
+
+        <TestimonialsSection />
 
         {/* Bagian Katalog & Kalkulator Terpadu */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">

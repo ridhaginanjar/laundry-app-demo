@@ -6,6 +6,8 @@ import {
   FAQ_ITEMS,
   KILOAN_RULES,
   SATUAN_ITEMS,
+  TESTIMONIALS,
+  TESTIMONIALS_SECTION,
 } from '../config/laundryConfig.ts';
 import {
   buildWhatsAppMessage,
@@ -27,6 +29,8 @@ test('Konfigurasi RAPIIN MATE valid dan tidak ada ID item satuan duplikat', () =
   }
   assert.equal(SATUAN_ITEMS.length, 28);
   assert.ok(FAQ_ITEMS.length >= 4);
+  assert.equal(TESTIMONIALS.length, 5);
+  assert.ok(TESTIMONIALS_SECTION.subtitle.length > 0);
 
   const ids = new Set(SATUAN_ITEMS.map((item) => item.id));
   assert.equal(ids.size, 28);

@@ -63,6 +63,12 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface TestimonialItem {
+  id: string;
+  customerName: string;
+  quote: string;
+}
+
 export const BUSINESS_INFO: BusinessInfo = {
   brandName: 'RAPIIN MATE',
   tagline: 'Laundry bersih, wangi higienis, dan rapi setiap hari di sekitar Anda.',
@@ -198,5 +204,43 @@ export const FAQ_ITEMS: FaqItem[] = [
     question: 'Bagaimana ketentuan antar-jemput 5 km dan cara pembayarannya?',
     answer:
       'Layanan antar-jemput dikenakan tarif datar Rp10.000 per transaksi untuk alamat dalam radius maksimal 5 km dari outlet Pondok Aren, Bintaro. Setelah pesan WhatsApp terkirim, admin kami akan mengonfirmasi jadwal kurir serta metode pembayaran (tunai atau transfer) saat serah terima.',
+  },
+];
+
+export const TESTIMONIALS_SECTION = {
+  title: 'Apa Kata Pelanggan?',
+  subtitle: 'Cerita singkat pelanggan setelah mencuci di RAPIIN MATE.',
+} as const;
+
+export const TESTIMONIALS: TestimonialItem[] = [
+  {
+    id: 'testi-sari',
+    customerName: 'Sari',
+    quote:
+      'Saya coba cuci setrika buat baju kerja. Hasilnya rapi, jadi pas sampai rumah tinggal masuk lemari.',
+  },
+  {
+    id: 'testi-dimas',
+    customerName: 'Dimas',
+    quote:
+      'Awalnya saya kira laundry 2 kg dihitung sesuai beratnya. Ternyata ada minimum 3 kg, tapi untungnya dijelaskan dari awal.',
+  },
+  {
+    id: 'testi-rani',
+    customerName: 'Rani',
+    quote:
+      'Pemesanan lewat WhatsApp cukup praktis. Saya bisa cek dulu rincian dan perkiraan biayanya sebelum pesan.',
+  },
+  {
+    id: 'testi-arif',
+    customerName: 'Arif',
+    quote:
+      'Pernah pakai layanan ekspres karena butuh seragam cepat. Selesainya sesuai waktu yang diinformasikan.',
+  },
+  {
+    id: 'testi-nadia',
+    customerName: 'Nadia',
+    quote:
+      'Bedcover saya dicuci di sini. Hasilnya bersih dan wanginya nggak terlalu menyengat, pas buat saya.',
   },
 ];
