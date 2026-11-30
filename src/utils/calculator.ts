@@ -166,6 +166,7 @@ export function buildWhatsAppMessage(
   const serviceMethod = estimate.antarJemputApplied
     ? `Antar-Jemput (Maks. ${BUSINESS_INFO.deliveryMaxRadiusKm} km)`
     : 'Antar Sendiri ke Outlet';
+
   const addressText = estimate.antarJemputApplied
     ? sanitizeWhatsAppField(form.pickupAddress) || '-'
     : '-';
